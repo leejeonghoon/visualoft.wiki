@@ -1,1 +1,1 @@
-Welcome to the visualoft wiki!
+[typeface](https://github.com/leejeonghoon/visualoft/wiki/typeface)
